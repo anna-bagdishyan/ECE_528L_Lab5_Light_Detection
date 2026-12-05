@@ -9,7 +9,7 @@ The Light Detection (I2C) lab interfaces with the following:
 * OPT3001 Ambient Light Sensor - TI BP-BASSENSORSMKII BoosterPack - [Product Link](https://www.ti.com/tool/BP-BASSENSORSMKII)
 
 ## Overview
-
+In this lab, the OPT3001 ambient light sensor on the TI BP-BASSENSORSMKII BoosterPack was integrated with the TI-RSLK MAX robot to control its motors based on measured light intensity. The eUSCI_B1 module of the MSP432 was configured in I2C master mode with a 400 kHz SCL clock sourced from the 12 MHz SMCLK. Using this base driver, a driver for the OPT3001 was written to configure the sensor and read its result register, which reports light intensity directly in lux. The measured lux was printed over UART to a serial terminal, and the I2C transactions between the MSP432 and the OPT3001 were observed on an oscilloscope to verify the sensor's 7-bit address (0x44) and the SCL frequency. Finally, the Controller_1 function was improved so that the speed of the motors scales with light intensity.
 ## Components Used
 | Components Used | Quantity    | Manufacturer 
 | -------------   | ----------- | -----------
