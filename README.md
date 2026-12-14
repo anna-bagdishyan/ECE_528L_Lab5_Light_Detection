@@ -15,9 +15,9 @@ In this lab, the OPT3001 ambient light sensor on the TI BP-BASSENSORSMKII Booste
 | -------------   | ----------- | -----------
 | MSP432 Launchpad  | 1 | Texas Instruments
 | USB-A to Micro-USB Cable  | 1 | N/A
-| TI-RSLK MAX Chassis   | 1 | Pololu
-| BP-BASSENSORSMKII BoosterPack  | 1 | Texas Instruments
-| Oscilloscope Probes  | 3 | N/A
+| Breadboard   | 1 | N/A
+| Jumper Wires  | 8 | N/A
+| 1.8” Color TFT LCD Display (ST7735R)   | 1 | Adafruit
 
 ## Analysis and Results  
 ### Task
